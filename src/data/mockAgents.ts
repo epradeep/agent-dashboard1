@@ -1,0 +1,58 @@
+import type { Agent } from "../types/agent";
+
+export const agents: Agent[] = [
+  {
+    id: 1,
+    name: "AWS Engineer",
+    status: "Running",
+    uptime: 250,
+    tasksCompleted: 42,
+    dpiScore: 88,
+  },
+  {
+    id: 2,
+    name: "HR Assistant",
+    status: "Running",
+    uptime: 350,
+    tasksCompleted: 35,
+    dpiScore: 66,
+  },
+  {
+    id: 3,
+    name: "Finance Bot",
+    status: "Stopped",
+    uptime: 450,
+    tasksCompleted: 5,
+    dpiScore: 0,
+  },
+  {
+    id: 4,
+    name: "Security Monitor",
+    status: "Error",
+    uptime: 120,
+    tasksCompleted: 18,
+    dpiScore: 45,
+  },
+  {
+    id: 5,
+    name: "Customer Support",
+    status: "Loading",
+    uptime: 15,
+    tasksCompleted: 2,
+    dpiScore: 20,
+  },
+  {
+    id: 6,
+    name: "DevOps Worker",
+    status: "Running",
+    uptime: 780,
+    tasksCompleted: 120,
+    dpiScore: 94,
+  },
+  // "AWS Engineer",
+  // "HR Assistant",
+  // "Finance Bot",
+  // "Security Monitor",
+  // "Customer Support",
+  // "DevOps Worker",
+];
